@@ -1,0 +1,254 @@
+.Sign_in_container {
+  min-height: 100vh;
+  background-color: var(--bg-canvas);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.sign_in_child {
+  display: flex;
+  width: 100%;
+  max-width: 880px;
+  min-height: 520px;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--slate-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+}
+
+/* Left Sapphire Gradient Branding Panel */
+.auth_brand_panel {
+  flex: 1;
+  background: var(--sapphire-gradient);
+  color: var(--text-inverse);
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.auth_brand_logo {
+  width: 180px;
+  max-width: 80%;
+  height: auto;
+  margin-bottom: 30px;
+}
+
+.auth_brand_panel h2 {
+  color: var(--text-inverse);
+  font-size: 1.6rem;
+  margin-bottom: 10px;
+}
+
+.auth_brand_panel p {
+  color: var(--sapphire-soft);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+/* Right Form Panel */
+.auth_form_panel {
+  flex: 1.1;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0;
+}
+
+/* Sign In / Sign Up Tabs */
+.auth_tabs {
+  display: flex;
+  border-bottom: 2px solid var(--slate-border);
+  margin-bottom: 24px;
+}
+
+.auth_tab_btn {
+  flex: 1;
+  padding: 12px;
+  background: none;
+  border: none;
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  cursor: pointer;
+  border-bottom: 3px solid transparent;
+  margin-bottom: -2px;
+  transition: all 0.2s ease;
+}
+
+.auth_tab_btn.active {
+  color: var(--sapphire-primary);
+  border-bottom-color: var(--sapphire-primary);
+}
+
+/* Form Elements */
+.auth_form_group {
+  margin-bottom: 16px;
+}
+
+.auth_form_group label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-heading);
+  margin-bottom: 6px;
+}
+
+.auth_form_group input {
+  border: 1px solid var(--slate-border);
+  padding: 11px 14px;
+  outline: none;
+  width: 100%;
+  max-width: 100%;
+  border-radius: var(--radius-md);
+  font-size: 0.95rem;
+  color: var(--text-heading);
+  background-color: var(--bg-surface);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.auth_form_group input::placeholder {
+  color: var(--text-muted);
+}
+
+.auth_form_group input:focus {
+  border-color: var(--sapphire-primary);
+  box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.12);
+}
+
+/* Password visibility toggle */
+.auth_input_wrapper {
+  position: relative;
+  display: flex;
+}
+
+.auth_input_wrapper input {
+  padding-right: 68px;
+}
+
+.auth_toggle_pw {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: var(--sapphire-primary);
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: var(--radius-sm);
+}
+
+.auth_toggle_pw:hover {
+  background-color: var(--sapphire-soft);
+}
+
+/* Forgot password row (sign-in only) */
+.auth_form_row {
+  display: flex;
+  justify-content: flex-end;
+  margin: -4px 0 8px;
+}
+
+.auth_forgot {
+  font-size: 0.82rem;
+  color: var(--sapphire-primary);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.auth_forgot:hover {
+  text-decoration: underline;
+}
+
+.auth_submit_btn {
+  width: 100%;
+  margin-top: 8px;
+  padding: 12px;
+  background-color: var(--sapphire-primary);
+  border: none;
+  border-radius: var(--radius-md);
+  color: var(--text-inverse);
+  font-family: var(--font-heading);
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.auth_submit_btn:hover {
+  background-color: var(--sapphire-hover);
+  transform: translateY(-1px);
+}
+
+.auth_submit_btn:active {
+  transform: translateY(0);
+}
+
+.auth_switch_text {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+
+.auth_switch_text span {
+  color: var(--sapphire-primary);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  .Sign_in_container {
+    padding: 16px;
+    align-items: flex-start;
+  }
+
+  .sign_in_child {
+    flex-direction: column;
+    min-height: 0;
+    margin: auto 0;
+  }
+
+  .auth_brand_panel {
+    padding: 24px 20px;
+  }
+
+  .auth_brand_logo {
+    width: 110px;
+    margin-bottom: 16px;
+  }
+
+  .auth_brand_panel h2 {
+    font-size: 1.25rem;
+  }
+
+  .auth_brand_panel p {
+    font-size: 0.88rem;
+  }
+
+  .auth_form_panel {
+    padding: 24px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .auth_form_panel {
+    padding: 20px 16px;
+  }
+
+  .auth_tabs {
+    margin-bottom: 20px;
+  }
+}

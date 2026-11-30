@@ -1,0 +1,53 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+:root {
+  /* Primary Sapphire Brand Colors */
+  --sapphire-primary: #1d4ed8; /* Main buttons, active links, primary highlights */
+  --sapphire-hover: #1e40af; /* Button hover state */
+  --sapphire-deep: #172554; /* Dark sidebar & heavy headers */
+  --sapphire-soft: #dbeafe; /* Soft badge tints & active focus glow */
+  --sapphire-btn-hover: #0747f843; /* Subtle backgrounds for cards & inputs */
+
+  /* Sapphire Gradient (For Welcome Banners & Auth Left Panel) */
+  --sapphire-gradient: linear-gradient(
+    135deg,
+    #172554 0%,
+    #1d4ed8 65%,
+    #0284c7 100%
+  );
+
+  /* Slate Neutrals & Surfaces */
+  --bg-canvas: #f1f5f9; /* Light slate page background */
+  --bg-surface: #ffffff; /* Pure white cards, modals, and inputs */
+  --slate-border: #cbd5e1; /* Clean input and card outlines */
+  --slate-muted-bg: #e2e8f0; /* Secondary button backgrounds */
+
+  /* Typography Colors */
+  --text-heading: #0f172a; /* Crisp dark slate for titles */
+  --text-body: #334155; /* Standard readable text */
+  --text-muted: #64748b; /* Subtitles, table headers, placeholders */
+  --left-bg: #64748b9a;
+  --text-inverse: #ffffff; /* Text on Sapphire buttons & dark sidebar */
+
+  /* Status & Gatekeeper Colors (Paid / Unpaid / Pending) */
+  --status-success-bg: #dcfce7;
+  --status-success-text: #15803d;
+  --status-danger-bg: #fee2e2;
+  --status-danger-text: #b91c1c;
+  --status-warning-bg: #fef3c7;
+  --status-warning-text: #b45309;
+
+  /* Spacing & Layout Metrics */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --shadow-card: 0 5px 15px rgba(15, 23, 42, 0.06);
+  --sidebar-width: 250px;
+
+  --font-heading:
+    "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+}

@@ -1,0 +1,283 @@
+.applicant_overview_container {
+  min-height: 100vh;
+  background-color: var(--bg-canvas);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+.applicant_overview_child {
+  width: 100%;
+  max-width: 880px;
+  min-height: 520px;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--slate-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+}
+.header {
+  display: flex;
+  background-color: var(--sapphire-deep);
+  justify-content: space-between;
+  width: 100%;
+  height: auto;
+}
+.header img {
+  height: 50px;
+  width: auto;
+}
+.registration_announcement {
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+  margin: 15px 10px 0px;
+}
+.registration_announcement button {
+  padding: 12px;
+  background-color: var(--sapphire-primary);
+  border: none;
+  border-radius: var(--radius-sm);
+  color: var(--text-inverse);
+}
+.registration_announcement button:hover {
+  background-color: var(--sapphire-hover);
+  transition: 0.7s;
+  transform: translateY(2px);
+}
+
+.overview_tabs {
+  display: flex;
+  border-bottom: 2px solid var(--slate-border);
+  max-width: 80%;
+  margin-bottom: 24px;
+  margin: auto;
+}
+
+.overview_tab_btn {
+  flex: 1;
+  padding: 12px;
+  background: none;
+  border: none;
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  cursor: pointer;
+  border-bottom: 3px solid transparent;
+  margin-bottom: -1px;
+  transition: all 0.2s ease;
+}
+
+.overview_tab_btn.active {
+  color: var(--sapphire-primary);
+  border-bottom-color: var(--sapphire-primary);
+}
+
+.overview_form {
+  width: 100%;
+  max-width: 680px;
+  min-height: 320px;
+  background-color: var(--sapphire-soft);
+  border: 1px solid var(--slate-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+  margin: 20px auto;
+}
+.overview_form_group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3rem;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20px;
+}
+.overview_form_group div {
+  display: flex;
+  flex-direction: column;
+  color: var(--text-heading);
+  margin-bottom: 6px;
+}
+.overview_form_group div label {
+  font-size: 1.2rem;
+  font-weight: 300;
+  margin-top: 8px;
+  margin-bottom: 6px;
+}
+.overview_form_group div input {
+  font-size: 0.8rem;
+  padding: 3px 5px 7px;
+  outline: none;
+  border: 2px solid var(--sapphire-primary);
+  border-radius: var(--radius-sm);
+  width: 250px;
+}
+.overview_form_group select {
+  font-size: 0.8rem;
+  padding: 3px 5px 7px;
+  outline: none;
+  border: 2px solid var(--sapphire-primary);
+  border-radius: var(--radius-sm);
+  width: 250px;
+}
+
+.olevel_row {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.overview_personal_info {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 10px 15px;
+}
+.overview_flex {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 20px;
+}
+.overview_flex > div {
+  display: flex;
+  flex-direction: column;
+}
+
+.overview_personal_info label {
+  font-size: 1rem;
+  font-weight: 300;
+  color: var(--text-heading);
+  margin-bottom: 6px;
+}
+.overview_flex input,
+.overview_flex select {
+  font-size: 0.8rem;
+  padding: 3px 5px 7px;
+  outline: none;
+  border: 2px solid var(--sapphire-primary);
+  border-radius: var(--radius-sm);
+}
+.overview_flex input:focus,
+.overview_flex select:focus {
+  border-color: var(--sapphire-primary);
+  box-shadow: 0 0 0 3px var(--sapphire-soft);
+}
+.olevel_row {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 14px;
+  margin-bottom: 12px;
+  align-items: center;
+}
+.olevel_row select {
+  font-size: 0.8rem;
+  padding: 3px 5px 7px;
+  outline: none;
+  border: 2px solid var(--sapphire-primary);
+  border-radius: var(--radius-sm);
+}
+.olevel_row input {
+  font-size: 0.8rem;
+  padding: 3px 7px;
+  outline: none;
+  border: 2px solid var(--slate-border);
+  border-radius: var(--radius-sm);
+}
+.olevel_row input:disabled {
+  background-color: var(--bg-canvas);
+  color: var(--text-muted);
+  font-weight: 600;
+  cursor: not-allowed;
+}
+.announcement {
+  width: 100%;
+  max-width: 680px;
+  min-height: 320px;
+  background-color: var(--sapphire-soft);
+  border: 1px solid var(--slate-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+  margin: 20px auto;
+}
+.announcement div h1 {
+  text-align: center;
+}
+.overview_form_group_program_selection {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 500px;
+  margin: 20px auto;
+  width: 100%;
+}
+.overview_form_group_program_selection div label {
+  font-size: 1.2rem;
+  font-weight: 300;
+  margin-top: 8px;
+  margin-bottom: 6px;
+}
+
+.overview_form_group_program_selection select {
+  font-size: 0.8rem;
+  padding: 3px 5px 7px;
+  outline: none;
+  border: 2px solid var(--sapphire-primary);
+  border-radius: var(--radius-sm);
+  width: 250px;
+}
+.next_pre_submit_btn {
+  display: flex;
+  gap: 5px;
+  flex-direction: row-reverse;
+  padding: 10px 30px;
+}
+.btn1 {
+  max-width: 300px;
+  width: 100%;
+  margin-top: 8px;
+  padding: 12px;
+  background-color: var(--sapphire-primary);
+  border: none;
+  border-radius: var(--radius-sm);
+  color: var(--text-inverse);
+}
+.btn2 {
+  max-width: 100px;
+  width: 100%;
+  margin-top: 8px;
+  padding: 12px;
+  background-color: var(--sapphire-primary);
+  border: none;
+  border-radius: var(--radius-sm);
+  color: var(--text-inverse);
+}
+.next_pre_submit_btn button :hover {
+  background-color: var(--sapphire-hover);
+  transition: 0.7s;
+  transform: translateY(2px);
+}
+.box_message {
+  width: 100%;
+  max-width: 380px;
+  min-height: 150px;
+  background-color: var(--bg-canvas);
+  border: 1px solid var(--slate-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+  margin: 5px 0px;
+}
+
+@media (max-width: 768px) {
+  .overview_flex {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .olevel_row {
+    grid-template-columns: 1.5fr 1fr;
+  }
+}
